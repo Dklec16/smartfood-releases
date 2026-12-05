@@ -1,1 +1,1 @@
-# smartfood-releases
+#kanippu-releases
